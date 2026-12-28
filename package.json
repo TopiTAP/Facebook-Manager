@@ -1,6 +1,13 @@
 {
   "name": "facebook-manager",
   "version": "1.0.0",
+  "author": "TopiTAP (https://github.com/TopiTAP)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TopiTAP/Facebook-Manager.git"
+  },
+  "bugs": "https://github.com/TopiTAP/Facebook-Manager/issues",
   "description": "Desktop workspace for planning, reviewing and publishing content to authorized Facebook Pages",
   "private": true,
   "engines": {

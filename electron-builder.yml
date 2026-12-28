@@ -1,5 +1,7 @@
 appId: com.facebookmanager.app
 productName: facebook-manager
+# A GitHub remote alone must not configure an app update feed.
+publish: null
 directories:
   buildResources: build
 files:

@@ -80,4 +80,4 @@ npm.cmd run test:package
 
 ## Project status
 
-This is an independent project. Facebook, Instagram and Meta are trademarks of their respective owners. Use only Pages and content you have permission to manage. No project license has been declared. Third-party components remain subject to their own terms.
+This independent project is maintained by [TopiTAP](https://github.com/TopiTAP). The source code and written guides are available under the [MIT License](LICENSE). See [credits and media rights](NOTICE.md) for artwork, demo footage, sound effects, dependencies and trademarks. Use only Pages and content you have permission to manage.
