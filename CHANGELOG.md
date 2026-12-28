@@ -1,6 +1,8 @@
 # Changelog
 
-## 1.0.0 · Unreleased
+## 1.0.0-preview.1 · Source preview
+
+The desktop manifest reports `1.0.0`. This preview distributes source code, the sample campaign and a [reproducible walkthrough](docs/WALKTHROUGH.md). Windows builds have no automatic update feed. The [MIT License](LICENSE) covers original code and written guides; see [media and dependency notices](NOTICE.md).
 
 ### Workspace and editing
 

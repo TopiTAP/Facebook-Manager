@@ -2,7 +2,7 @@
 
 ## Report a security concern
 
-Use GitHub's **Report a vulnerability** option if the repository has private reporting enabled. Otherwise, ask the maintainer for a private contact method without posting sensitive details. Do not attach a real workspace, credentials, a browser profile or unredacted network traffic to an issue.
+Use GitHub's [private vulnerability reporting form](https://github.com/TopiTAP/Facebook-Manager/security/advisories/new). Sign in and choose **Report a vulnerability** on the Security tab. Keep security details out of public issues and discussions. Do not attach a real workspace, credentials, a browser profile or unredacted network traffic.
 
 Include the app version, OS, whether you used a source or installed build, the affected screen, expected behavior and a minimal example using fictional data. Replace names, Page IDs, personal paths, messages and URLs with placeholders. There is no published support window or guaranteed response time.
 

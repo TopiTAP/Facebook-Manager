@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup and troubleshooting
+    url: https://github.com/TopiTAP/Facebook-Manager/blob/main/SUPPORT.md
+    about: Find Windows setup steps, common fixes and the Roman Urdu quick start.
+  - name: Report a security concern privately
+    url: https://github.com/TopiTAP/Facebook-Manager/security/advisories/new
+    about: Keep sensitive details out of public issues.

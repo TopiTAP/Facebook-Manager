@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090c13" />
+    <title>Facebook Manager — Plan posts for multiple Pages on Windows</title>
+    <meta
+      name="description"
+      content="See the Windows desktop app in action. Try a two-post CSV campaign, review local drafts and preview a Reel without signing into Facebook."
+    />
+    <meta property="og:title" content="Facebook Manager · Desktop post planner" />
+    <meta
+      property="og:description"
+      content="Watch the 50-second demo, explore the app screens and try the sample campaign."
+    />
+    <meta property="og:image" content="https://topitap.github.io/Facebook-Manager/social.jpg" />
+    <meta property="og:url" content="https://topitap.github.io/Facebook-Manager/" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="icon.png" />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="width" aria-label="Main">
+        <a class="wordmark" href="./"
+          ><img src="icon.png" alt="" width="36" height="36" /> Facebook Manager</a
+        >
+        <a href="#tour">Screenshots</a>
+        <a href="#start">Setup</a>
+        <a href="https://github.com/TopiTAP/Facebook-Manager/blob/main/docs/HOW-TO-USE.md">Guide</a>
+        <a class="github" href="https://github.com/TopiTAP/Facebook-Manager"
+          >GitHub <span aria-hidden="true">↗</span></a
+        >
+      </nav>
+    </header>
+    <main class="width" id="main">
+      <section class="hero" aria-labelledby="headline">
+        <div>
+          <p class="label">Windows desktop <i></i> MIT license</p>
+          <h1 id="headline">One queue for your <em>Facebook Pages.</em></h1>
+          <p class="lead">
+            Write captions, import a CSV and preview Reels before you publish. Your drafts stay on
+            your computer. You can try the whole example without a Facebook login.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#start">Run from source <span aria-hidden="true">↓</span></a>
+            <a href="https://github.com/TopiTAP/Facebook-Manager/actions/workflows/windows.yml"
+              >View Windows tests <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+        <figure id="demo">
+          <div class="player">
+            <video
+              controls
+              playsinline
+              preload="none"
+              width="1920"
+              height="1080"
+              poster="demo/bloom.webp"
+              aria-label="Facebook Manager desktop demonstration"
+              src="demo/Facebook-Manager-Demo.mp4"
+            >
+              <track kind="captions" label="English" srclang="en" src="demo/en.vtt" />
+            </video>
+            <button hidden type="button" id="play" aria-label="Play 50-second demo with sound">
+              <span
+                ><svg viewBox="0 0 24 24" width="29" height="29" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M6 4a1.5 1.5 0 0 1 2.25-1.3l13 8a1.5 1.5 0 0 1 0 2.6l-13 8A1.5 1.5 0 0 1 6 20Z"
+                  /></svg></span
+              ><b>Watch demo</b><small>00:50</small>
+            </button>
+          </div>
+          <figcaption>
+            <label for="chapter">Chapters</label>
+            <select id="chapter" disabled>
+              <option value="0">00:00 · Overview</option>
+              <option value="4">00:04 · Profiles and Pages</option>
+              <option value="8">00:08 · Light and dark themes</option>
+              <option value="11">00:11 · Quick Composer</option>
+              <option value="15">00:15 · Search and import CSV</option>
+              <option value="21.5">00:21 · Edit a draft</option>
+              <option value="26">00:26 · Preview a schedule</option>
+              <option value="30">00:30 · Channels and downloads</option>
+              <option value="34">00:34 · Watch a folder</option>
+              <option value="39">00:39 · Play a Reel</option>
+              <option value="42.5">00:42 · Reports and alerts</option>
+              <option value="45.5">00:45 · Backup and review</option>
+            </select>
+            <a download href="demo/Facebook-Manager-Demo.mp4">MP4 ↓</a>
+          </figcaption>
+          <p id="error" hidden>
+            Playback unavailable. Download the MP4 above or follow the screenshots below.
+          </p>
+        </figure>
+      </section>
+      <section id="tour" aria-labelledby="screens">
+        <p class="label">Inside the desktop app</p>
+        <h2 id="screens">From two captions to three drafts.</h2>
+        <p>
+          Follow the fictional Sample Garden Page through the Windows app. Select a step, then open
+          the screenshot for a closer look.
+        </p>
+        <div class="walk">
+          <div class="steps" aria-label="Screenshot selector">
+            <a
+              href="screens/dark.webp"
+              data-alt="Two sample Pages in the dark Page directory"
+              aria-current="step"
+              ><span>01</span>Page directory</a
+            >
+            <a href="screens/light.webp" data-alt="The same two sample Pages in the light theme"
+              ><span>02</span>Light theme</a
+            >
+            <a
+              href="screens/composer.webp"
+              data-alt="A text post for Sample Garden in Quick Composer"
+              ><span>03</span>Quick Composer</a
+            >
+            <a href="screens/campaign.webp" data-alt="Two imported CSV rows, both set to Draft"
+              ><span>04</span>CSV import</a
+            >
+            <a
+              href="screens/edit.webp"
+              data-alt="The second draft with a two-line caption and editable hashtags"
+              ><span>05</span>Edit a draft</a
+            >
+            <a
+              href="screens/schedule.webp"
+              data-alt="A separate scheduling preview at 9 am and 1 pm, four hours apart"
+              ><span>06</span>Schedule preview</a
+            >
+            <a href="screens/reel.webp" data-alt="A blue flower Reel playing in the preview window"
+              ><span>07</span>Reel preview</a
+            >
+            <a
+              href="screens/queue.webp"
+              data-alt="The queue shows three local drafts and zero pending publications"
+              ><span>08</span>Final queue</a
+            >
+          </div>
+          <figure>
+            <a id="full" href="screens/dark.webp" target="_blank" rel="noopener"
+              ><img
+                width="1800"
+                height="1200"
+                loading="lazy"
+                id="screen"
+                src="screens/dark.webp"
+                alt="Two sample Pages in the dark Page directory"
+            /></a>
+            <figcaption id="detail" aria-live="polite">
+              Two sample Pages in the dark Page directory
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="start" aria-labelledby="first">
+        <div>
+          <p class="label">Try it on Windows x64</p>
+          <h2 id="first">Run the sample campaign.</h2>
+          <p>
+            Start with a clean workspace. The sample only uses local drafts. Internet access is
+            needed for the initial setup.
+          </p>
+          <div class="actions">
+            <a
+              class="primary"
+              href="https://github.com/TopiTAP/Facebook-Manager/archive/refs/heads/main.zip"
+              >Source ZIP <span aria-hidden="true">↓</span></a
+            ><a
+              href="https://github.com/TopiTAP/Facebook-Manager/blob/main/docs/QUICKSTART-UR.md"
+              lang="ur-Latn"
+              >Roman Urdu guide ↗</a
+            >
+          </div>
+        </div>
+        <ol>
+          <li>
+            <strong>Open the project.</strong> Install a supported
+            <a href="https://nodejs.org/">Node.js LTS</a> version (22.16 or later) with npm. Extract
+            the ZIP and double-click <code>start.cmd</code>. Keep its terminal open.
+          </li>
+          <li>
+            <strong>Register a practice Page.</strong> In Local Profiles, add <code>Practice</code>.
+            In Add Facebook Page, select it and enter <code>Sample Garden</code> with ID
+            <code>90123</code>. Leave it disconnected.
+          </li>
+          <li>
+            <strong>Import two captions.</strong> In Bulk CSV Dispatch, import
+            <a href="https://github.com/TopiTAP/Facebook-Manager/blob/main/examples/campaign.csv"
+              >examples/campaign.csv</a
+            >. Keep both rows in Draft mode and click <b>Queue (2)</b>.
+          </li>
+          <li>
+            <strong>Check the result.</strong> Automation Pipeline should show
+            <b>2 drafts, 0 pending</b>. To add a third draft like the video,
+            <a href="https://github.com/TopiTAP/Facebook-Manager/blob/main/docs/WALKTHROUGH.md"
+              >watch a video folder</a
+            >
+            and copy in a new clip.
+          </li>
+        </ol>
+      </section>
+      <section class="facts" aria-labelledby="check">
+        <h2 id="check">Before publishing</h2>
+        <p>
+          Live Meta publishing remains unverified. It needs an authorized Page connection and your
+          confirmation for each run. Schedules run on this computer while the app is open and the
+          computer is awake.
+        </p>
+        <p>
+          <a href="https://github.com/TopiTAP/Facebook-Manager/blob/main/SECURITY.md"
+            >Data and privacy</a
+          >
+          ·
+          <a
+            href="https://github.com/TopiTAP/Facebook-Manager/blob/main/docs/HOW-TO-USE.md#connect-and-publish-deliberately"
+            >Page permissions</a
+          >
+          ·
+          <a href="https://github.com/TopiTAP/Facebook-Manager/issues/new/choose"
+            >Report a problem</a
+          >
+        </p>
+      </section>
+    </main>
+    <footer class="width">
+      <span
+        >An independent project by <a href="https://github.com/TopiTAP">TopiTAP</a>. Unaffiliated
+        with Meta.</span
+      ><a href="https://github.com/TopiTAP/Facebook-Manager/blob/main/NOTICE.md"
+        >License and credits</a
+      >
+    </footer>
+  </body>
+</html>

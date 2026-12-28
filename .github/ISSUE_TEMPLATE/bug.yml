@@ -1,0 +1,34 @@
+name: Report a bug
+description: Show how to reproduce a problem with the Windows app or the demo site.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Use fictional Pages and captions. Leave out account details, tokens, backup files, personal paths and raw logs. [Report a security concern privately](https://github.com/TopiTAP/Facebook-Manager/security/advisories/new).
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Include the source tag or commit and Windows version. For the demo site, include the browser instead.
+      placeholder: v1.0.0-preview.1, Windows 11 x64, Node.js 26.12.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start with a clean workspace if possible. Can you reproduce it using examples/campaign.csv?
+      placeholder: |
+        1. Open Bulk CSV Dispatch.
+        2. Import the sample campaign.
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+      description: Include the exact error text after removing any private information. For a queue problem, include the item mode and status.
+    validations:
+      required: true
