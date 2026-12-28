@@ -1,0 +1,31 @@
+name: Windows checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '26.12.0'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run check
+      - run: npm run build:win
+      - run: npm run test:ui
+      - name: Check local editing without browsers or optional tools
+        run: npm run test:ui
+        env:
+          MANAGER_SMOKE_MINIMAL: '1'
+      - run: npm run test:package

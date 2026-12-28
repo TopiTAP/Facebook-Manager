@@ -1,0 +1,35 @@
+appId: com.facebookmanager.app
+productName: facebook-manager
+directories:
+  buildResources: build
+files:
+  - out/main/index.js
+  - out/preload/index.js
+  - out/renderer/index.html
+  - out/renderer/assets/*.{js,css,png}
+  - resources/icon.png
+  - package.json
+  - '!**/{Data,Profiles,Backups,Exports,bin,GitHub-Ready,Release-Plan,Release-Assets}/**'
+  - '!**/{.env*,*.zip,*.log,*.fbprofile,*.bak,store.json}'
+asarUnpack:
+  - resources/**
+win:
+  executableName: facebook-manager
+nsis:
+  artifactName: ${name}-${version}-setup.${ext}
+  shortcutName: ${productName}
+  uninstallDisplayName: ${productName}
+  createDesktopShortcut: always
+mac:
+  entitlementsInherit: build/entitlements.mac.plist
+  notarize: false
+dmg:
+  artifactName: ${name}-${version}.${ext}
+linux:
+  icon: resources/icon.png
+  target:
+    - AppImage
+  category: Utility
+appImage:
+  artifactName: ${name}-${version}.${ext}
+npmRebuild: false

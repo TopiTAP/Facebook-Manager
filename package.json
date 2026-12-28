@@ -1,0 +1,68 @@
+{
+  "name": "facebook-manager",
+  "version": "1.0.0",
+  "description": "Desktop workspace for planning, reviewing and publishing content to authorized Facebook Pages",
+  "private": true,
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "main": "./out/main/index.js",
+  "scripts": {
+    "format": "prettier --write .",
+    "lint": "eslint src electron.vite.config.ts --max-warnings=0",
+    "test": "node --test tests/workspace.test.cjs",
+    "test:ui": "node tests/run-ui.cjs",
+    "test:package": "node tests/windows-package.cjs",
+    "check": "npm run typecheck && npm test && npm run lint",
+    "typecheck:node": "tsc --noEmit -p tsconfig.node.json --composite false",
+    "typecheck:web": "tsc --noEmit -p tsconfig.web.json --composite false",
+    "typecheck": "npm run typecheck:node && npm run typecheck:web",
+    "prestart": "node -e \"require('electron')\"",
+    "start": "electron-vite preview",
+    "predev": "node -e \"require('electron')\"",
+    "dev": "electron-vite dev",
+    "build": "npm run typecheck && electron-vite build",
+    "postinstall": "electron-builder install-app-deps",
+    "build:unpack": "npm run build && electron-builder --dir --publish never",
+    "build:win": "npm run build && electron-builder --win --publish never",
+    "build:mac": "npm run build && electron-builder --mac --publish never",
+    "build:linux": "npm run build && electron-builder --linux --publish never"
+  },
+  "overrides": {
+    "tar@^7": "8.2.3",
+    "semver@~7.7.3": "7.8.6",
+    "minimatch@^9": "11.0.28",
+    "minimatch@^10": "11.0.28"
+  },
+  "dependencies": {
+    "@electron-toolkit/preload": "^3.0.2",
+    "@electron-toolkit/utils": "^4.0.0",
+    "csv-parse": "^7.0.3",
+    "fflate": "^0.8.2"
+  },
+  "devDependencies": {
+    "@electron-toolkit/eslint-config-prettier": "^3.0.0",
+    "@electron-toolkit/eslint-config-ts": "^3.1.0",
+    "@electron-toolkit/tsconfig": "^2.0.0",
+    "@electron/asar": "3.4.1",
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^22.19.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "electron": "45.8.2",
+    "electron-builder": "^26.0.12",
+    "electron-vite": "^5.0.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "lucide-react": "^1.32.0",
+    "prettier": "^3.7.4",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.6"
+  }
+}
