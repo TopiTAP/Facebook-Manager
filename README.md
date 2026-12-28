@@ -6,7 +6,9 @@
 
 Plan posts for multiple Facebook Pages on Windows. Write captions, import a CSV or preview a folder of Reels. Review each Page, file and time in one queue before authorizing a run.
 
-**[Watch the demo](https://topitap.github.io/Facebook-Manager/#demo)** · [Download source ZIP](https://github.com/TopiTAP/Facebook-Manager/archive/refs/heads/main.zip) · [Setup](#run-from-source-on-windows) · [User guide](docs/HOW-TO-USE.md) · [Roman Urdu](docs/QUICKSTART-UR.md)
+**[Watch the demo](https://topitap.github.io/Facebook-Manager/#demo)** · **[Download source ZIP](https://github.com/TopiTAP/Facebook-Manager/archive/refs/tags/v1.0.0-preview.1.zip)** · [Setup](#run-from-source-on-windows) · [User guide](docs/HOW-TO-USE.md) · [Roman Urdu](docs/QUICKSTART-UR.md)
+
+[v1.0.0-preview.1 release notes](https://github.com/TopiTAP/Facebook-Manager/releases/tag/v1.0.0-preview.1) · [Tested revision](https://github.com/TopiTAP/Facebook-Manager/actions/runs/52374607572) · [Wiki](https://github.com/TopiTAP/Facebook-Manager/wiki) · [Discussions](https://github.com/TopiTAP/Facebook-Manager/discussions/1)
 
 ## 50-second demo
 
@@ -22,14 +24,14 @@ Follow two captions from [campaign.csv](examples/campaign.csv) into the queue. A
 
 Use a supported 64-bit [Node.js](https://nodejs.org/) release with npm. The project requires Node 22.16 or later; the Windows checks use Node 26.12.0. The first installation and first launch may download dependencies and the Electron runtime.
 
-1. [Download the source](https://github.com/TopiTAP/Facebook-Manager/archive/refs/heads/main.zip) and extract the complete project into a writable folder. This source preview includes the code, guides and demo. It contains no prebuilt installer.
+1. [Download the source](https://github.com/TopiTAP/Facebook-Manager/archive/refs/tags/v1.0.0-preview.1.zip) and extract the complete project into a writable folder. This source preview includes the code, guides and demo. It contains no prebuilt installer.
 2. Open the folder containing `package.json` and `package-lock.json`.
 3. Double-click **`start.cmd`**. The `start.bat` launcher calls the same script. Keep its terminal open during development.
 
 Or clone the project with Git and run these commands in PowerShell:
 
 ```powershell
-git clone https://github.com/TopiTAP/Facebook-Manager.git
+git clone --branch v1.0.0-preview.1 https://github.com/TopiTAP/Facebook-Manager.git
 cd Facebook-Manager
 npm.cmd ci
 npm.cmd run dev
@@ -68,7 +70,7 @@ You can now edit a caption, export a planning backup or remove the two rows. The
 
 ## Scope and verification
 
-- **Windows x64:** [GitHub Actions](https://github.com/TopiTAP/Facebook-Manager/actions/workflows/windows.yml) runs type checks, regression tests, lint, a production build, two UI runs and a package comparison. [See a successful run](https://github.com/TopiTAP/Facebook-Manager/actions/runs/52373255458). Local tests also opened Edge and Chrome to blank pages on Windows 11. Other browsers, macOS and Linux need separate validation.
+- **Windows x64:** [GitHub Actions](https://github.com/TopiTAP/Facebook-Manager/actions/workflows/windows.yml) runs type checks, regression tests, lint, a production build, two UI runs and a package comparison. [See the results for Preview 1](https://github.com/TopiTAP/Facebook-Manager/actions/runs/52374607572). Local tests also opened Edge and Chrome to blank pages on Windows 11. Other browsers, macOS and Linux need separate validation.
 - **Scheduling runs on this computer.** Keep the app open, the computer awake and the Page connected. A new run after a restart requires confirmation. Missed times can be due immediately.
 - **External services:** publishing, notifications, channel checks and downloader responses were tested with fixtures. Live provider behavior, app review, account permissions and delivery remain unverified. Test on a Page you control before relying on the integration.
 - **Distribution:** Windows setup, upgrade, uninstall and rollback still need end-to-end testing. The local test build is unsigned. The source tree contains no installer or bundled browser, FFmpeg or yt-dlp binaries.
